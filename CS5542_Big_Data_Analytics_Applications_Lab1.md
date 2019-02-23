@@ -37,6 +37,7 @@ Above are different libraries used for performing Tokenization and  Lemmatizatio
 * Stored count of each keywords against tokens across all the captions for later use
 * Filtered the captions and Urls which contains tokens and stored into 2 new arrays **my_captions** and **my_urls**.
 * Stored these 2 arrays into 2 new columns in a CSV called **NewDataSet** 
+* Created different arrays for storing images based on keywords
 
 **Report the Image Statistics based on each word after the processing**
 
@@ -47,4 +48,13 @@ Above are different libraries used for performing Tokenization and  Lemmatizatio
 
 **Sample images based on words in project theme**
 
+![Sampling](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Sampling.PNG)
+
+Created Folders for each of the keywords
+Downloading the images from Urls using Urlllib library
+
+![Folders](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/sampling_folders.PNG)
+
 **Perform SIFT Feature Extraction**
+
+
