@@ -11,3 +11,12 @@
 
 ![Dataset](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Dataset.PNG)
 
+
+**Perform Basic NLP (Tokenization, Lemmatization) on top of image captions**
+
+![Libraries used](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Libraries.PNG)
+
+![Tokenization](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Tokenization.PNG)
+
+![Lemmetization](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Lemmetization.PNG)
+
