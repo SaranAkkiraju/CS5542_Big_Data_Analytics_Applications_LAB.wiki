@@ -12,7 +12,7 @@
 ![Dataset](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Dataset.PNG)
 
 
-**Perform Basic NLP (Tokenization, Lemmatization) on top of image captions and Sample images based on words in project theme**
+**Perform Basic NLP (Tokenization, Lemmatization) on top of image captions**
 
 ![Libraries used](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Libraries.PNG)
 
@@ -44,5 +44,7 @@ Above are different libraries used for performing Tokenization and  Lemmatizatio
 
 * Above is the code and Output after performing Image statistics using keywords.
 * Used Matlplotllib library for visualization
+
+**Sample images based on words in project theme**
 
 **Perform SIFT Feature Extraction**
