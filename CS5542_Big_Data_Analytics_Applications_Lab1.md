@@ -57,4 +57,8 @@ Downloading the images from Urls using Urlllib library
 
 ## **Perform SIFT Feature Extraction**
 
+![Interest Points](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Interest%20Points.PNG)
 
+![Image Matches](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Image%20matches.PNG)
+
+![Function Call](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/result.PNG)
