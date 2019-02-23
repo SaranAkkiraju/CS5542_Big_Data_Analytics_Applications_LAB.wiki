@@ -7,4 +7,7 @@
 **Download the Dataset as listed in Project Dataset as provided in Project Sheet.**
 
 * Downloaded SBU Dataset from http://www.cs.virginia.edu/~vicente/sbucaptions/
-* Created a CSV using SBU_captioned_photo_dataset_captions and SBU_captioned_photo_dataset_urls text files in the dataset
+* Created a CSV(**SBU_captioned_photo_dataset**) using SBU_captioned_photo_dataset_captions and SBU_captioned_photo_dataset_urls text files in the dataset
+
+![Dataset](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab1/Documentation/Dataset.PNG)
+
