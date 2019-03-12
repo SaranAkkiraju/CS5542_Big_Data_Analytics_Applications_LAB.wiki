@@ -29,4 +29,6 @@
 
 ## **Report your accuracy in any of BLEU, CIDER, METEOR and ROGUE measures**
 
+![Output](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab2/Documentation/Bleu_and_rouge.PNG)
 
+![Code](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab2/Documentation/Bleu_and_rough_code.PNG)
