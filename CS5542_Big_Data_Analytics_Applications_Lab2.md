@@ -23,8 +23,10 @@
 
 ## **Generate 4 captions for each image. (Beam Search3. k=4)**
 
-https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab2/Documentation/Caption4.PNG
+![Caption4](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab2/Documentation/Caption4.PNG)
 
 * Updated beam_size to 4 in Caption Generator to generate 4 captions instead of 3 
+
+## **Report your accuracy in any of BLEU, CIDER, METEOR and ROGUE measures**
 
 
