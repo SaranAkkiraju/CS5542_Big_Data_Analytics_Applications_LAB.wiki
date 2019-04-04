@@ -89,14 +89,13 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 ### Code
 ![Code](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code9.PNG)
 
+### Measure the accuracy of the generated captions in BLEU and ROGUE
+
+### code
+![cd](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/code11.PNG)
+
 ### Output
-         
-
-### Captions
-
-
-### Measure the accuracy of the generated captions in BLEU
-
+![Op5](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op5.PNG)
 
 ## Data Analytics based on Unsupervised Learning
 * Text classification is done with the help of K-Means Clustering.
