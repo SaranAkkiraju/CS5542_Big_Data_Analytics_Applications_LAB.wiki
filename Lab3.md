@@ -111,4 +111,8 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 
 ### Prediction
 
-
+## Libraries Installed:
+* Keras
+* Pylot
+* Tensorflow
+* nltk
