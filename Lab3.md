@@ -17,6 +17,24 @@
 
 ## Create your own Show and Tell Model using your dataset
 
+
+
+## Preprocess the caption data
+* First, take the input i.e caption.txt file.
+* Convert the text into lower and remove the punctuation
+
+### Code
+![Pre](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code1.PNG)
+
+
+* Save the image id and the description in a text file 
+
+* Make two different text file for train and validation
+
+* The following sets are divided into 70:30 ratio. 
+
+![gen](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code2.PNG)
+
 ### Extract Features
 
 * First, give the images as "input" to the pre-trained model -"VGG MODEL" to get the image features out of it.
@@ -25,23 +43,12 @@
 Reference link:- https://machinelearningmastery.com/use-pre-trained-vgg-model-classify-objects-photographs/
 
 ### Code
-
+![extract](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code3.PNG)
 
 ### Output
+![op1](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op1.PNG)
+![Op2](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/OP2.PNG)
 
-
-## Preprocess the caption data
-* First, take the input i.e caption.txt file.
-* Convert the text into lower and remove the punctuation
-
-### Code
-
-
-* Save the image id and the description in a text file 
-
-* Make two different text file for train and validation
-
-* The following sets are divided into 70:30 ratio. 
 
 ## Training a Deep Learning Model
 * Give the train images, output features.pkl file and description.txt as inputs for the model.
