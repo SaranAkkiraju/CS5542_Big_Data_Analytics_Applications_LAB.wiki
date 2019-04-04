@@ -4,11 +4,11 @@
 
 ** Team         : 4**
 
-**# Objectives:**
-**## Image Caption Generator:**
-Create your own Show and Tell Model using your dataset. (Describe why did you choose the dataset for creating the model)
-Generate captions for your own dataset using the Show and Tellmodel.
-Report your accuracy in BLEU, CIDER, METEOR and ROGUE measures.
+# Objectives:
+## Image Caption Generator:
+1. Create your own Show and Tell Model using your dataset. (Describe why did you choose the dataset for creating the model)
+1. Generate captions for your own dataset using the Show and Tellmodel.
+1. Report your accuracy in BLEU, CIDER, METEOR and ROGUE measures.
 Data Analytics based on Unsupervised Learning
 Perform analytics on your own dataset using a machine learning and Deep Learning based Unsupervised Learning.
 Dataset
