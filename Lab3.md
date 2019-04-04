@@ -1,14 +1,9 @@
-Lab Assignment #3
-harish tata edited this page 5 minutes ago · 3 revisions
-Submitted by
-Harish Tata
+**# Submitted by : Saran Akkiraju**
+**# Class ID     : 1**
+**# Team         : 4**
 
-Class ID: 25
-
-Team 4
-
-Objectives:
-Image Caption Generator:
+**# Objectives:**
+**## Image Caption Generator:**
 Create your own Show and Tell Model using your dataset. (Describe why did you choose the dataset for creating the model)
 Generate captions for your own dataset using the Show and Tellmodel.
 Report your accuracy in BLEU, CIDER, METEOR and ROGUE measures.
