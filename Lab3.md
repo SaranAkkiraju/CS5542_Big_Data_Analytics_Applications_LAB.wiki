@@ -1,8 +1,8 @@
-** Submitted by : Saran Akkiraju**
+**Submitted by : Saran Akkiraju**
 
-** Class ID     : 1**
+**Class ID     : 1**
 
-** Team         : 4**
+**Team         : 4**
 
 # Objectives:
 ## Image Caption Generator:
