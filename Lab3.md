@@ -17,8 +17,6 @@
 
 ## Create your own Show and Tell Model using your dataset
 
-
-
 ## Preprocess the caption data
 * First, take the input i.e caption.txt file.
 * Convert the text into lower and remove the punctuation
@@ -54,11 +52,12 @@ Reference link:- https://machinelearningmastery.com/use-pre-trained-vgg-model-cl
 * Give the train images, output features.pkl file and description.txt as inputs for the model.
 * Load the datasets load_set()(this is used for loading)
 * Give the descriptions.txt to "load_clean_descriptions()" which parses and makes a dictionary of caption with a startseq and endseq.It is used as a signal i.e end of the process.
-
+![Code4](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code4.PNG)
 
 * load_photo_features() will load the photo features and filter only what we needed
 
 * to_lines() will convert the dictionary into a list of strings and create_tokenizer to fit a tokenizer. 
+![code6](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code6.PNG)
 
 * create_sequences() will transform the data into two input arrays.
    1. photo feature
@@ -68,7 +67,7 @@ Reference link:- https://machinelearningmastery.com/use-pre-trained-vgg-model-cl
 * The model gives the output i.e prediction as a probability distribution over other words.
 * output data is encoded using one-hot.
 
-
+![code7](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code7.PNG)
 ## Model
 * The feature extractor model needs input photo features of a vector of 4096 elements.
 
@@ -77,17 +76,18 @@ Reference link:- https://machinelearningmastery.com/use-pre-trained-vgg-model-cl
 * Both of the above models produce 256 element vector and 50% dropout to avoid overfitting.
 
 * At last decoder, the model combines both using an addition operation and fed to a dense 256 neuron layer that can predict the entire output vocabulary for the next word. 
-
+![code5](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code5.PNG)
 * Saving the best-trained model 
+![code8](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code8.PNG)
 
 ### Output
-
+![Op3](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op3.PNG)
 
 ## Generate the captions
 Give the description.txt and tokenizer.pkl as input for generating the caption for the image
 
 ### Code
-
+![Code](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code9.PNG)
 
 ### Output
          
@@ -110,13 +110,11 @@ Give the description.txt and tokenizer.pkl as input for generating the caption f
 * Test a caption to which cluster it belongs
 
 ### Code
-
+![Code10](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Code10.PNG)
 
 ### Output
-### Clusters
-
-
-### Prediction
+### Clusters & Prediction
+![Op4](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op4.PNG)
 
 ## Libraries Installed:
 * Keras
