@@ -29,12 +29,14 @@ The key advantage of using k-means algorithm is that it is simple and easy to un
 ## How it Works?
 
 For clustering the image using k-means, we first need to convert it into a 2-dimensional array whose shape will be (length*width, channels).
-
+![Pic1](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab4/Documentation/Pic1.PNG)
 
 Image has been converted to a 2-dimensional array. Next, fit the k-means algorithm on this reshaped array and obtain the clusters. The cluster_centers_ function of k-means will return the cluster centers and labels_ function will give us the label for each pixel
+![Pic2](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab4/Documentation/pic2.PNG)
 
 
 Bringing back the clusters to their original shape, i.e. 3-dimensional image, and plotting the results.
+![Pic3](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab4/Documentation/pic3.PNG)
 
 
 ## Improvements in results
@@ -43,5 +45,5 @@ Bringing back the clusters to their original shape, i.e. 3-dimensional image, an
 ![Old](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op5.PNG)
 
 ### After Segmentation
-
+![Op](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab4/Documentation/Output.PNG)
 
