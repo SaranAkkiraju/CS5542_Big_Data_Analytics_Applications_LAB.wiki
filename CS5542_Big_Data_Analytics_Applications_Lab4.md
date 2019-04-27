@@ -39,7 +39,7 @@ Bringing back the clusters to their original shape, i.e. 3-dimensional image, an
 ![Pic3](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab4/Documentation/pic3.PNG)
 
 
-## Improvements in results
+## Change in accuracy
 
 ### Before Segmentation
 ![Old](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op5.PNG)
