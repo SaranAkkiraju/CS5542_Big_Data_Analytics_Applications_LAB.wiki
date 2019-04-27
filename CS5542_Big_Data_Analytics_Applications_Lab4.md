@@ -39,5 +39,8 @@ Bringing back the clusters to their original shape, i.e. 3-dimensional image, an
 
 ## Improvements in results
 
+### Without Segmentation
+![Old](https://github.com/SaranAkkiraju/CS5542_Big_Data_Analytics_Applications_LAB/blob/master/Lab3/Documentation/Op5.PNG)
+
 
 
